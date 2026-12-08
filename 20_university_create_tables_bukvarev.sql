@@ -1,6 +1,6 @@
 -- 1. Сначала создаем родительскую таблицу (кафедры)
 CREATE TABLE departments (
-    department_num integer NOT NULL,
+    department_num SERIAL,
     faculty_code integer NOT NULL,
     department_name text NOT NULL,
     degree_granting_department boolean NOT NULL,
